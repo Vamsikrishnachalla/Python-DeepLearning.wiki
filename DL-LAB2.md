@@ -71,6 +71,38 @@ RESULTS Obtained after changing:
 ![r2](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DLLAB2/Documentation/res2.PNG)
 
 We'll observe the changes by changing the parameters again:
+![p3](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DLLAB2/Documentation/param3.PNG)
+
+results obtained are:
+![r3](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DLLAB2/Documentation/res3.PNG)
+
+# Configuration:
+•	PyCharm 3.4
+
+•	Tensor Board
+
+# Dataset:
+
+Here I am considering IPL Matches dataset, which have many classes in them, but we consider only few for our working. 
+
+Source to dataset: https://www.kaggle.com/manasgarg/ipl/data
+
+# Parameters:
+Batch size, number of epochs, number of checkpoints, learning rate etc are the parameters that I have considered here.
+
+# Evaluation and discussion:
+Using data_eval.py file, we would initially tokenize the input data that is considered for evaluation. This would remove the unnecessary content from the dataset and make it ready for evaluation. Now we need to evaluate the effects of changing the parameters on accuracy and loss. Now for this purpose we change the learning rate parameter for this evaluation purpose. 
+
+# Conclusion:
+I have obtained optimum results on this training set. We might have got better accuracy rates when performing classification using RNN’s Etc. However, when working with CNN, we have achieved optimum performance of the system. Due to low capacity of the system, I have tested the parameters with minimal hyper parameters and obtained the results. 
+
+# References:
+
+* https://github.com/jiegzhan/multi-class-text-classification-cnn
+* https://www.kaggle.com/
+* https://www.tensorflow.org/
+
+
 
 
 
