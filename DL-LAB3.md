@@ -1,4 +1,4 @@
-# AUTHOR
+##  AUTHOR
 ## Vamsi Krishna Challa
 ### Class Id : 10
 
@@ -31,5 +31,18 @@ This lab assignment is all about implementing Text classification using CNN , RN
 * TensorBoard
 
 ## DataSet:
-Here I have considered a IMDB dataset that can be obtained from inbuilt Keras package. 
+Here I have considered a IMDB dataset that can be obtained from inbuilt Keras package. It has 25000 sample data that can be used to train and test out model.
+
+## Parameters:
+Below are the parameters that I have set for running this model
+* max_features
+* maxlen
+* batch_size
+* embedding_dims 
+* filters 
+* kernel_size 
+* hidden_dims 
+* epochs 
+
+## Evaluation:
 
