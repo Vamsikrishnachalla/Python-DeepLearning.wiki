@@ -27,11 +27,20 @@ This lab assignment is all about implementing Text classification using CNN , RN
 * Every time you run the text classification over a neural network for the considered dataset, make note of the accuracy and loss values that are obtained when running the model.
 
 ### Importing packages and datasets:
+![1](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/import.PNG)
+
 ### Set and define the parameters:
+![2](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/defineparameters.PNG)
+
 ### Load the data:
+![3](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/load.PNG)
+
 ### Max pooling and implementing hidden layers:
+![4](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/hidden.PNG)
+
 ### Run the model:
 (the above code snippets are for cnn :)
+![5](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/run.PNG)
 
 ## Configuration:
 * PYCHARM : 3.4
@@ -53,10 +62,13 @@ Below are the parameters that I have set for running this model
 
 ## Evaluation and discussion:
 When we perform lstm classification over the considered imdb data set, we obtain accuracy of about 0.836.
+![6](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/lstm.PNG)
 
 When we perform cnn based text classification over the considered imdb dataset, we obtain an accuracy of about 0.804.
+![7](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/cnn.PNG)
 
 When we perform rnn based text classification over the considered imdb dataset, we obtain an accuracy of about 0.551.
+![8](https://github.com/Vamsikrishnachalla/Python-DeepLearning/blob/master/DL/DL%20LAB3/documentation/rnn.PNG)
 
 ## Conclusion:
 Over this dataset we observe that the highest accuracy is obtained when we perform text classification over the imdb data set while considering the case of lstm.  LSTM performs better than both rnn and cnn. 
