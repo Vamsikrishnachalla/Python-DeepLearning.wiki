@@ -10,7 +10,7 @@ This lab assignment is all about implementing Text classification using CNN , RN
 * We then analyze every classification over the neural network and compare the results.
 
 ## Approaches and Methods:
-* We first load the dataset that can be found in the data folder into the program for performing classification.
+* We first load the data-set that can be found in the data folder into the program for performing classification.
 * Then setup the training parameters to train the model 
 * Import the classes and functions that are needed to train the model.
 * We then define the embedding layer to train the model.
@@ -25,6 +25,13 @@ This lab assignment is all about implementing Text classification using CNN , RN
 * Compute accuracy and loss parameters.
 * Repeat the process for all the three text classifications over CNN , RNN and LSTM.
 * Every time you run the text classification over a neural network for the considered dataset, make note of the accuracy and loss values that are obtained when running the model.
+
+### Importing packages and datasets:
+### Set and define the parameters:
+### Load the data:
+### Max pooling and implementing hidden layers:
+### Run the model:
+(the above code snippets are for cnn :)
 
 ## Configuration:
 * PYCHARM : 3.4
@@ -44,5 +51,17 @@ Below are the parameters that I have set for running this model
 * hidden_dims 
 * epochs 
 
-## Evaluation:
+## Evaluation and discussion:
+When we perform lstm classification over the considered imdb data set, we obtain accuracy of about 0.836.
+
+When we perform cnn based text classification over the considered imdb dataset, we obtain an accuracy of about 0.804.
+
+When we perform rnn based text classification over the considered imdb dataset, we obtain an accuracy of about 0.551.
+
+## Conclusion:
+Over this dataset we observe that the highest accuracy is obtained when we perform text classification over the imdb data set while considering the case of lstm.  LSTM performs better than both rnn and cnn. 
+
+References: 
+* https://www.tensorflow.org/programmers_guide/
+* https://github.com/keras-team
 
